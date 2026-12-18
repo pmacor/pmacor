@@ -11,7 +11,7 @@ I am a PhD student in Departamento de Astronomía de la Universidad de La Serena
 - 🔮 More: Love TTRPG, read and play games about fantasy worlds and magic systems
 
 
-[![pmarchantc's github stats](https://github-readme-stats.vercel.app/api?username=pmarchantc&count_private=true&show_icons=true&theme=discord_old_blurple&hide_rank=false)](https://github.com/anuraghazra/github-readme-stats)
+[![pmarchantc's github stats](https://github-readme-stats.vercel.app/api?username=pmacor&count_private=true&show_icons=true&theme=discord_old_blurple&hide_rank=false)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pmarchantc&theme=discord_old_blurple)](https://github.com/pmarchantc/github-readme-stats)
 -->
